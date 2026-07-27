@@ -1,0 +1,9 @@
+database:
+  host: localhost
+  port: 3307
+  user: root
+  password: root097
+  database: config_storage
+
+source:
+  path: SSL/src
